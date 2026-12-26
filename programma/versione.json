@@ -1,0 +1,23 @@
+{
+ "versione": "2.22.0",
+ "file": "Prime pagine Spalluto Setup 2.22.0.exe",
+ "size": 125754322,
+ "sha256": "12cf5bec3137139dc8226f64a97dbdc0670ae749e059b0be9117fa178c03604b",
+ "parti": [
+  {
+   "nome": "setup-2.22.0.part00",
+   "size": 47185920,
+   "sha256": "3e1797d9aca8a7706fab539647cd59b3e5223d7ac6ba88c6c42aa16ead8dfb83"
+  },
+  {
+   "nome": "setup-2.22.0.part01",
+   "size": 47185920,
+   "sha256": "ed694c1da9c3f092f5739dcf059ee4d406895f010baa615ba4adcec5d7167e4c"
+  },
+  {
+   "nome": "setup-2.22.0.part02",
+   "size": 31382482,
+   "sha256": "f69b18b802af46c694eadf28d67a2892161a85c5564a64674149bfac07d48b58"
+  }
+ ]
+}

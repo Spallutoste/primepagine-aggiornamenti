@@ -1,0 +1,18 @@
+{
+ "versione": "2026-12-22b",
+ "nota": "Correzioni all'elenco fonti di Prime pagine Spalluto. L'app le legge ogni 4 ore e le usa senza reinstallare. riviste: voci di lib/lista.js (stesso id) da correggere o aggiungere; cadenze: id → d, w, 2w, m, 2m, q, 4m, 6m, y; testate: voci del catalogo quotidiani (stesso id).",
+ "riviste": [
+  {
+   "id": "bloomberg",
+   "per": "m"
+  },
+  {
+   "id": "jamie",
+   "chiusa": "chiusa nel 2017 (Jamie Oliver Group e Hearst)"
+  }
+ ],
+ "cadenze": {
+  "bloomberg": "m"
+ },
+ "testate": []
+}
