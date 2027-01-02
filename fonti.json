@@ -1,0 +1,190 @@
+{
+ "versione": "2026-12-30a",
+ "nota": "Correzioni all'elenco fonti di Prime pagine Spalluto. L'app le legge ogni 4 ore e le usa senza reinstallare. riviste: voci di lib/lista.js (stesso id) da correggere o aggiungere; cadenze: id → d, w, 2w, m, 2m, q, 4m, 6m, y; testate: voci del catalogo quotidiani (stesso id).",
+ "riviste": [
+  {
+   "id": "bloomberg",
+   "per": "m"
+  },
+  {
+   "id": "jamie",
+   "chiusa": "chiusa nel 2017 (Jamie Oliver Group e Hearst)"
+  },
+  {
+   "id": "economist",
+   "pr": "magazines/m/the-economist"
+  },
+  {
+   "id": "spectator",
+   "pr": "magazines/m/the-spectator"
+  },
+  {
+   "id": "le-point",
+   "pr": "magazines/m/le-point"
+  },
+  {
+   "id": "barrons",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "culture-sunday-times",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "expresso-e",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "frisson",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "fuera-de-serie",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "how-to-spend-it",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "il-gusto",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "il-mio-computer",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "l-obs",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "la-lettura",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "new-statesman",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "s-moda",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "boston-globe-magazine",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "the-face",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "sunday-times-magazine",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "times-magazine",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "vpro-gids",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "icon-elpais",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "gambero-rosso",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "play-uk",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "titanic-satira",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  },
+  {
+   "id": "wired-it",
+   "chiusa": "tolta da Stefano il 30/12/2026: non la cerco più (le copertine già scaricate restano in archivio)"
+  }
+ ],
+ "cadenze": {
+  "bloomberg": "m"
+ },
+ "testate": [
+  {
+   "id": "corriere-della-sera",
+   "src": {
+    "gl": "corriere-della-sera",
+    "ko": {
+     "cc": "it",
+     "slug": "corriere_della_sera"
+    },
+    "pr": "newspapers/n/corriere-della-sera"
+   }
+  },
+  {
+   "id": "il-sole-24-ore",
+   "src": {
+    "gl": "il-sole-24-ore",
+    "ko": {
+     "cc": "it",
+     "slug": "sole24ore"
+    },
+    "pr": "newspapers/n/il-sole-24-ore"
+   }
+  },
+  {
+   "id": "il-giornale",
+   "src": {
+    "gl": "il-giornale",
+    "pr": "newspapers/n/il-giornale-italy-228k"
+   }
+  },
+  {
+   "id": "il-fatto-quotidiano",
+   "src": {
+    "gl": "il-fatto-quotidiano",
+    "pr": "newspapers/n/il-fatto-quotidiano"
+   }
+  },
+  {
+   "id": "il-foglio",
+   "src": {
+    "gl": "il-foglio",
+    "pr": "newspapers/n/il-foglio-quotidiano"
+   }
+  },
+  {
+   "id": "libero",
+   "src": {
+    "gl": "libero",
+    "pr": "newspapers/n/libero"
+   }
+  },
+  {
+   "id": "la-verita",
+   "src": {
+    "gl": "la-verita",
+    "pr": "newspapers/n/la-verita-790g"
+   }
+  },
+  {
+   "id": "il-tempo",
+   "src": {
+    "gl": "il-tempo",
+    "pr": "newspapers/n/il-tempo-nazionale"
+   }
+  },
+  {
+   "id": "il-riformista",
+   "src": {
+    "gl": "il-riformista",
+    "pr": "newspapers/n/il-riformista-italy"
+   }
+  }
+ ]
+}
